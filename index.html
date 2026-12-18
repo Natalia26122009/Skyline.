@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SKYLINE — O céu é o limite. Estúdio criativo de marketing digital, design e branding</title>
+<meta name="description" content="Skyline é um estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Estratégia, criatividade e tecnologia para marcas que ultrapassam a linha do horizonte.">
+<meta name="theme-color" content="#0A0B2A">
+<!-- Fontes oficiais da marca (guia v2): Montserrat · Fraunces Italic · Space Mono. Offline, entram os fallbacks. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Fraunces:ital,opsz,wght@1,9..144,300..600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<meta property="og:title" content="SKYLINE — O céu é o limite.">
+<meta property="og:description" content="Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 150'%3E%3Crect width='220' height='150' rx='26' fill='%230A0B2A'/%3E%3Cpath d='M28 128Q110 60 192 128Q110 86 28 128Z' fill='%233E6BFF'/%3E%3Cpath transform='translate(87 23) scale(.3833)' d='M60 0C63 42 74 54 114 60 74 66 63 78 60 120 57 78 46 66 6 60 46 54 57 42 60 0Z' fill='%23F5F7FF'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ FUNDO ============ -->
+<div class="bg" aria-hidden="true">
+  <div class="bg__grid"></div>
+  <div class="bg__orb bg__orb--a"></div>
+  <div class="bg__orb bg__orb--b"></div>
+  <div class="bg__orb bg__orb--c"></div>
+  <div class="bg__noise"></div>
+  <div class="bg__vign"></div>
+</div>
+
+<!-- ============ SPRITE DE ÍCONES ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <!-- ===== Marca v2 (guia oficial): gradientes, estrela, horizonte e barras ===== -->
+  <defs>
+    <linearGradient id="gArc" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7FB0FF"/><stop offset=".5" stop-color="#4E7DFF"/><stop offset="1" stop-color="#9B87F5"/>
+    </linearGradient>
+    <linearGradient id="gBar1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3E6BFF"/><stop offset="1" stop-color="#7FB0FF"/></linearGradient>
+    <linearGradient id="gBar2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5F7CFF"/><stop offset="1" stop-color="#9B87F5"/></linearGradient>
+    <linearGradient id="gBar3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8A7BF0"/><stop offset="1" stop-color="#C7BCFF"/></linearGradient>
+    <linearGradient id="gStarB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#CFE1FF"/><stop offset="1" stop-color="#3E6BFF"/></linearGradient>
+    <radialGradient id="gGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#CFE1FF" stop-opacity=".9"/><stop offset=".35" stop-color="#3E6BFF" stop-opacity=".35"/><stop offset="1" stop-color="#0A0B2A" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pStar" d="M60 0C63 42 74 54 114 60 74 66 63 78 60 120 57 78 46 66 6 60 46 54 57 42 60 0Z"/>
+    <!-- símbolo: estrela sobre a linha do horizonte -->
+    <symbol id="sky" viewBox="0 0 220 150">
+      <ellipse cx="110" cy="104" rx="76" ry="20" fill="url(#gGlow)" opacity=".5"/>
+      <path d="M28 128Q110 60 192 128Q110 86 28 128Z" fill="url(#gArc)"/>
+      <circle cx="110" cy="46" r="32" fill="url(#gGlow)"/>
+      <use href="#pStar" transform="translate(87 23) scale(.3833)" fill="#F5F7FF"/>
+    </symbol>
+    <symbol id="skyMono" viewBox="0 0 220 150">
+      <path d="M28 128Q110 60 192 128Q110 86 28 128Z" fill="currentColor"/>
+      <use href="#pStar" transform="translate(87 23) scale(.3833)" fill="currentColor"/>
+    </symbol>
+    <!-- E em barras -->
+    <symbol id="bars" viewBox="0 0 34 26">
+      <rect x="0" y="0" width="34" height="6" rx="3" fill="url(#gBar1)"/>
+      <rect x="0" y="10" width="34" height="6" rx="3" fill="url(#gBar2)"/>
+      <rect x="0" y="20" width="34" height="6" rx="3" fill="url(#gBar3)"/>
+    </symbol>
+  </defs>
+  <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0c.6 6.6 5.4 11.4 12 12-6.6.6-11.4 5.4-12 12-.6-6.6-5.4-11.4-12-12C6.6 11.4 11.4 6.6 12 0z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-brand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 2.6l2.3 6.9 6.9 2.3-6.9 2.3-2.3 6.9-2.3-6.9L2.8 12l6.9-2.3z"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M18.6 4.4h2.8M20 3v2.8"/></symbol>
+  <symbol id="i-design" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 20l3.2-.8L19.5 5.9a2 2 0 000-2.8l-.6-.6a2 2 0 00-2.8 0L2.8 15.8 2 19a1 1 0 001 1z"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M14.6 4.6l4.8 4.8"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8.5 6.5L3 12l5.5 5.5M15.5 6.5L21 12l-5.5 5.5M13.6 3.6l-3.2 16.8"/></symbol>
+  <symbol id="i-megaphone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 10v4a1 1 0 001 1h2l7 4V5L7 9H5a1 1 0 00-1 1z"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M17.5 9.2a4 4 0 010 5.6M20 6.8a7.5 7.5 0 010 10.4M7 15v4.5"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/><circle cx="18" cy="5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="12" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="18" cy="19" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-film" viewBox="0 0 24 24"><rect x="2.6" y="4.6" width="18.8" height="14.8" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M8 4.6v14.8M16 4.6v14.8M2.6 12h18.8"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.6" y="4.8" width="18.8" height="14.4" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M3.4 6.6l8.6 6.2 8.6-6.2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M6.4 3.4h3l1.6 4-2 1.4a12 12 0 006.2 6.2l1.4-2 4 1.6v3a2 2 0 01-2.2 2A17.4 17.4 0 014.4 5.6a2 2 0 012-2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M12 21.4s7-5.7 7-11a7 7 0 10-14 0c0 5.3 7 11 7 11z"/><circle cx="12" cy="10.2" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.5l5 5 10-11"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></symbol>
+  <symbol id="i-sliders" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M3 8h18M3 16h18"/><circle cx="9" cy="8" r="2.4" fill="currentColor" stroke="none"/><circle cx="15" cy="16" r="2.4" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5.4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M7.4 10.4v6.2M7.4 7.5v.1M11.4 16.6v-6.2M11.4 13.2c0-1.6 1-2.8 2.6-2.8s2.6 1.1 2.6 3v3.2"/></symbol>
+  <symbol id="i-behance" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M2.8 6.2h5.4a2.7 2.7 0 010 5.4H2.8zM2.8 11.6h5.9a2.9 2.9 0 010 5.8H2.8zM14.6 13.8h6.6a3.3 3.3 0 10-6.6 0 3.3 3.3 0 006.4 1M15.4 6.9h5"/></symbol>
+  <symbol id="i-dribbble" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" d="M5 6.6c4.2 4.4 6.4 9.4 7.1 15M3.4 13.6c5.6-.8 10.4.5 14.2 4M8.6 3.4c3.6 3.4 8 4.9 12.4 4.4"/></symbol>
+</svg>
+
+<div class="wrap">
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <div class="container nav__in">
+    <a href="#top" class="brand" aria-label="Skyline — início">
+      <svg class="brand__sky" viewBox="0 0 220 150" aria-hidden="true"><use href="#sky"/></svg>
+      <span class="wm">SKYLIN<svg viewBox="0 0 34 26" aria-hidden="true"><use href="#bars"/></svg></span>
+    </a>
+    <nav class="nav__links" aria-label="Navegação principal">
+      <a href="#estudio">Estúdio</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#processo">Processo</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav__cta">
+      <a href="#contato" class="btn btn--solid magnetic" data-magnetic><span>Iniciar projeto</span><svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile">
+        <i></i><i></i><i></i>
+      </button>
+    </div>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="mobile" id="mobile">
+  <a href="#estudio">Estúdio</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#processo">Processo</a>
+  <a href="#trabalhos">Trabalhos</a>
+  <a href="#depoimentos">Clientes</a>
+  <a href="#faq">FAQ</a>
+  <a href="#contato" style="color:var(--blue-soft)">Iniciar projeto →</a>
+</div>
+
+<!-- ============ HERO ============ -->
+<main id="top">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="container">
+    <div class="hero__top">
+      <span class="pill"><i class="dot"></i> Aceitando projetos · 2026</span>
+      <span class="pill">Estúdio criativo · Guaratuba / PR — remoto para todo o Brasil</span>
+    </div>
+
+    <div class="hero__sym sym-anim" aria-hidden="true">
+      <div class="hsym__glow"></div>
+      <svg viewBox="0 0 220 150">
+        <g class="arc"><ellipse cx="110" cy="104" rx="76" ry="20" fill="url(#gGlow)" opacity=".5"/><path d="M28 128Q110 60 192 128Q110 86 28 128Z" fill="url(#gArc)"/></g>
+        <g class="st"><circle cx="110" cy="46" r="32" fill="url(#gGlow)"/><use href="#pStar" transform="translate(87 23) scale(.3833)" fill="#F5F7FF"/></g>
+      </svg>
+    </div>
+
+    <h1 id="hero-title" class="wm" aria-label="Skyline">
+      <span aria-hidden="true">SKYLIN<svg viewBox="0 0 34 26"><use href="#bars"/></svg></span>
+    </h1>
+    <p class="tagline">O céu é o <span class="lim">limite.</span></p>
+
+    <p class="hero__lead rv">
+      Estúdio criativo de <strong>marketing digital, design gráfico, branding e desenvolvimento de sites</strong>.
+      Estratégia, criatividade e tecnologia para marcas que querem ultrapassar a linha do horizonte.
+    </p>
+    <div class="hero__actions rv rv-d1">
+      <a href="#contato" class="btn btn--solid magnetic" data-magnetic><span>Começar um projeto</span><svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="#trabalhos" class="btn magnetic" data-magnetic><span>Ver trabalhos</span><svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <ul class="hero__trust rv rv-d2">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Entregas semanais</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Escopo e preço transparentes</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>Suporte pós-lançamento</li>
+    </ul>
+    <img class="chrome-star rv rv-d3" src="img/estrela-cromada.png" alt="Estrela cromada tridimensional, símbolo da Skyline">
+  </div>
+  <div class="sunrise" aria-hidden="true"></div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marquee">
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>BRANDING</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>DESIGN GRÁFICO</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>SITES &amp; E-COMMERCE</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>TRÁFEGO PAGO</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>SOCIAL MEDIA</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>MOTION</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>SEO</span>
+    <span class="marquee__item"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>IDENTIDADE VISUAL</span>
+  </div>
+</div>
+
+<!-- ============ MANIFESTO / ESTÚDIO ============ -->
+<section id="estudio" aria-labelledby="estudio-title">
+  <div class="chrome chrome--ribbon" aria-hidden="true"><img src="img/fita-cromada.png" alt=""></div>
+  <div class="container manifesto">
+    <div class="manifesto__sticky">
+      <p class="eyebrow rv">01 — O estúdio</p>
+      <h2 id="estudio-title" class="rv rv-d1">Estratégia,<br>criatividade<br>e <span class="outline">tecnologia</span>.</h2>
+      <div class="taglist rv rv-d2">
+        <span class="tag">Direção de arte</span>
+        <span class="tag">Branding</span>
+        <span class="tag">Web</span>
+        <span class="tag">Performance</span>
+        <span class="tag">Conteúdo</span>
+      </div>
+    </div>
+    <div class="manifesto__body">
+      <p class="rv">Não fazemos “artes soltas”. Construímos sistemas visuais que funcionam em qualquer ponto de contato — do feed ao site, do anúncio à embalagem.</p>
+      <p class="rv rv-d1">Cada projeto começa por uma pergunta simples: o que essa marca precisa que as pessoas sintam, entendam e façam? A partir daí definimos território visual, hierarquia, tom de voz e os indicadores que vão provar se a comunicação está funcionando.</p>
+      <p class="rv rv-d2">Trabalhamos em ciclos curtos, com entregas visíveis a cada semana. Você acompanha o processo, participa das decisões e recebe arquivos organizados, manuais de marca e um site pronto para crescer junto com o negócio.</p>
+      <div class="taglist rv rv-d3" style="margin-top:38px">
+        <span class="tag">Futurismo sofisticado</span>
+        <span class="tag">Minimalismo expressivo</span>
+        <span class="tag">Design editorial</span>
+        <span class="tag">Geometria abstrata</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="rule"></div></div>
+
+<!-- ============ SERVIÇOS ============ -->
+<section id="servicos" aria-labelledby="servicos-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">02 — Serviços</p>
+        <h2 id="servicos-title" class="rv rv-d1">O que a Skyline<br><span class="grad">constrói</span> com você.</h2>
+      </div>
+      <p class="rv rv-d2">Seis frentes integradas. Contrate uma ou combine todas — a marca continua coerente do primeiro rascunho ao último anúncio.</p>
+    </div>
+
+    <div class="services">
+      <article class="svc rv tilt">
+        <span class="svc__num">/ 01</span>
+        <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-brand"/></svg></div>
+        <h3>Branding &amp; Identidade</h3>
+        <p>Construção de marcas com território próprio, sistema visual consistente e aplicação real no dia a dia do negócio.</p>
+        <ul>
+          <li>Naming e posicionamento</li>
+          <li>Logotipo e sistema de marca</li>
+          <li>Paleta, tipografia e grid</li>
+          <li>Manual de identidade completo</li>
+        </ul>
+      </article>
+
+      <article class="svc rv rv-d1 tilt">
+        <span class="svc__num">/ 02</span>
+        <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-design"/></svg></div>
+        <h3>Design Gráfico</h3>
+        <p>Peças com direção de arte definida — cada publicação com uma ideia visual central, sem decoração sem função.</p>
+        <ul>
+          <li>Design editorial e apresentações</li>
+          <li>Material impresso e embalagem</li>
+          <li>Campanhas e key visuals</li>
+          <li>Templates escaláveis</li>
+        </ul>
+      </article>
+
+      <article class="svc rv rv-d2 tilt">
+        <span class="svc__num">/ 03</span>
+        <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>Sites &amp; E-commerce</h3>
+        <p>Experiências digitais rápidas, responsivas e otimizadas para conversão — com acabamento de estúdio, não de template.</p>
+        <ul>
+          <li>Landing pages de alta conversão</li>
+          <li>Sites institucionais e portfólios</li>
+          <li>Lojas virtuais e integrações</li>
+          <li>Performance, SEO técnico e CMS</li>
+        </ul>
+      </article>
+
+      <article class="svc rv tilt">
+        <span class="svc__num">/ 04</span>
+        <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-megaphone"/></svg></div>
+        <h3>Marketing Digital</h3>
+        <p>Tráfego pago e orgânico guiados por dado. Criativos testados, públicos segmentados e leitura clara de resultado.</p>
+        <ul>
+          <li>Meta Ads, Google Ads e TikTok</li>
+          <li>SEO e marketing de conteúdo</li>
+          <li>Funil, CRM e automação</li>
+          <li>Relatórios de performance</li>
+        </ul>
+      </article>
+
+      <article class="svc rv rv-d1 tilt">
+        <span class="svc__num">/ 05</span>
+        <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-share"/></svg></div>
+        <h3>Social Media</h3>
+        <p>Calendário editorial, narrativa e design de feed que sustentam a marca ao longo do tempo — sem repetição vazia.</p>
+        <ul>
+          <li>Planejamento e calendário</li>
+          <li>Arte, legenda e hashtag</li>
+          <li>Reels, carrosséis e stories</li>
+          <li>Gestão e resposta de comunidade</li>
+        </ul>
+      </article>
+
+      <article class="svc rv rv-d2 tilt">
+        <span class="svc__num">/ 06</span>
+        <div class="svc__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-film"/></svg></div>
+        <h3>Motion &amp; Conteúdo</h3>
+        <p>Movimento com propósito: animações de marca, vídeos curtos e assets prontos para anúncio e redes.</p>
+        <ul>
+          <li>Logo reveal e motion branding</li>
+          <li>Vídeos para tráfego pago</li>
+          <li>Edição e legendas dinâmicas</li>
+          <li>Banco de assets da marca</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESSO ============ -->
+<section id="processo" aria-labelledby="processo-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">03 — Processo</p>
+        <h2 id="processo-title" class="rv rv-d1">Do briefing<br>ao <span class="outline">lançamento</span>.</h2>
+      </div>
+      <p class="rv rv-d2">Um método claro, com entregas semanais e critérios objetivos de aprovação. Sem mistério, sem retrabalho infinito.</p>
+    </div>
+
+    <div class="proc">
+      <article class="step rv">
+        <span class="step__n">01</span>
+        <h3>Imersão</h3>
+        <p>Briefing profundo, análise de mercado, auditoria da presença atual e definição de objetivos mensuráveis.</p>
+        <span class="mono">Semana 1 · Diagnóstico</span>
+      </article>
+      <article class="step rv rv-d1">
+        <span class="step__n">02</span>
+        <h3>Estratégia</h3>
+        <p>Posicionamento, persona, arquitetura de mensagem e plano de canais. O território criativo nasce aqui.</p>
+        <span class="mono">Semana 2 · Direção</span>
+      </article>
+      <article class="step rv rv-d2">
+        <span class="step__n">03</span>
+        <h3>Criação</h3>
+        <p>Identidade, design e desenvolvimento em ciclos curtos, com versões comparáveis e feedback estruturado.</p>
+        <span class="mono">Semanas 3–6 · Produção</span>
+      </article>
+      <article class="step rv rv-d3">
+        <span class="step__n">04</span>
+        <h3>Lançamento</h3>
+        <p>Publicação, campanhas no ar, medição e otimização contínua com relatório de desempenho mensal.</p>
+        <span class="mono">Contínuo · Performance</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRABALHOS ============ -->
+<section id="trabalhos" aria-labelledby="trabalhos-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">04 — Trabalhos</p>
+        <h2 id="trabalhos-title" class="rv rv-d1">Projetos<br>selecionados.</h2>
+      </div>
+      <p class="rv rv-d2">Uma amostra de marcas que ganharam forma com a gente — identidade, site e campanha trabalhando juntos.</p>
+    </div>
+
+    <div class="works">
+      <!-- Projeto 1 -->
+      <article class="work rv">
+        <div class="work__art">
+          <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E6BFF"/><stop offset="1" stop-color="#9B87F5"/></linearGradient>
+              <linearGradient id="g1b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171B4A"/><stop offset="1" stop-color="#080A22"/></linearGradient>
+            </defs>
+            <rect width="640" height="440" fill="url(#g1b)"/>
+            <g opacity=".16" stroke="#fff" stroke-width="1">
+              <path d="M0 110h640M0 220h640M0 330h640M160 0v440M320 0v440M480 0v440"/>
+            </g>
+            <circle cx="440" cy="180" r="130" fill="none" stroke="url(#g1)" stroke-width="1.4" opacity=".8"/>
+            <circle cx="440" cy="180" r="86" fill="url(#g1)" opacity=".22"/>
+            <rect x="90" y="250" width="200" height="120" rx="4" fill="none" stroke="#9B87F5" stroke-width="1.4" opacity=".7"/>
+            <rect x="120" y="286" width="140" height="10" rx="5" fill="#fff" opacity=".85"/>
+            <rect x="120" y="308" width="96" height="8" rx="4" fill="#3E6BFF" opacity=".9"/>
+            <rect x="120" y="326" width="120" height="8" rx="4" fill="#fff" opacity=".28"/>
+            <path d="M540 60l10 26 26 10-26 10-10 26-10-26-26-10 26-10z" fill="#3E6BFF"/>
+            <text x="90" y="120" font-family="Futura,Century Gothic,sans-serif" font-size="44" letter-spacing="10" fill="#fff" opacity=".92">AURORA</text>
+            <text x="92" y="150" font-family="monospace" font-size="12" letter-spacing="5" fill="#9B87F5">BRAND SYSTEM · 2025</text>
+          </svg>
+        </div>
+        <div class="work__body">
+          <div class="work__meta"><span class="chip">Branding</span><span class="chip">Identidade</span><span class="chip">Site</span></div>
+          <h3>Aurora Café</h3>
+          <p>Reposicionamento completo de uma cafeteria de bairro para marca de origem: naming de linha, identidade, embalagem e site com pedido integrado.</p>
+          <div class="work__stats">
+            <div><span>Reconhecimento</span><b>+184%</b></div>
+            <div><span>Pedidos online</span><b>3,2×</b></div>
+          </div>
+          <a href="#contato" class="link-u">Quero algo assim <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <!-- Projeto 2 -->
+      <article class="work rv">
+        <div class="work__art">
+          <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><linearGradient id="g2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0A0B2A"/><stop offset="1" stop-color="#1B2160"/></linearGradient></defs>
+            <rect width="640" height="440" fill="url(#g2)"/>
+            <g stroke="#3E6BFF" stroke-width="1" opacity=".3">
+              <path d="M0 380h640M0 320h640M0 260h640M0 200h640"/>
+            </g>
+            <g transform="translate(60,60)">
+              <rect width="230" height="150" rx="10" fill="#0D0F33" stroke="rgba(255,255,255,.14)"/>
+              <rect x="14" y="14" width="70" height="8" rx="4" fill="#9B87F5"/>
+              <rect x="14" y="32" width="130" height="14" rx="4" fill="#fff" opacity=".88"/>
+              <rect x="14" y="56" width="100" height="8" rx="4" fill="#fff" opacity=".3"/>
+              <rect x="14" y="100" width="76" height="26" rx="13" fill="#3E6BFF"/>
+            </g>
+            <g transform="translate(350,120)">
+              <rect width="230" height="150" rx="10" fill="#0D0F33" stroke="rgba(62,107,255,.45)"/>
+              <rect x="14" y="14" width="70" height="8" rx="4" fill="#3E6BFF"/>
+              <rect x="14" y="32" width="150" height="14" rx="4" fill="#fff" opacity=".9"/>
+              <rect x="14" y="56" width="112" height="8" rx="4" fill="#fff" opacity=".3"/>
+              <rect x="14" y="100" width="76" height="26" rx="13" fill="url(#g1)"/>
+            </g>
+            <g stroke="#9B87F5" stroke-width="2.4" fill="none" opacity=".85" stroke-linecap="round">
+              <path d="M60 360l70-40 60 22 70-72 60 34 66-88 60 44 64-30"/>
+            </g>
+            <g fill="#fff">
+              <circle cx="390" cy="270" r="4"/><circle cx="450" cy="304" r="4"/><circle cx="516" cy="216" r="5" fill="#3E6BFF"/>
+            </g>
+            <text x="60" y="418" font-family="monospace" font-size="12" letter-spacing="5" fill="#9B87F5">NOVA FINANÇAS · UI/UX + SITE</text>
+          </svg>
+        </div>
+        <div class="work__body">
+          <div class="work__meta"><span class="chip">Web design</span><span class="chip">Desenvolvimento</span><span class="chip">SEO</span></div>
+          <h3>Nova Finanças</h3>
+          <p>Site institucional e plataforma de conteúdo para uma consultoria financeira: design system próprio, blog escalável e migração sem perda de autoridade.</p>
+          <div class="work__stats">
+            <div><span>Tráfego orgânico</span><b>+212%</b></div>
+            <div><span>Conversão</span><b>4,8%</b></div>
+          </div>
+          <a href="#contato" class="link-u">Ver como fazemos <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+
+      <!-- Projeto 3 -->
+      <article class="work rv">
+        <div class="work__art">
+          <svg viewBox="0 0 640 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <radialGradient id="g3" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#232A6E"/><stop offset="1" stop-color="#07081E"/></radialGradient>
+              <linearGradient id="g3b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3E6BFF"/><stop offset="1" stop-color="#9B87F5"/></linearGradient>
+            </defs>
+            <rect width="640" height="440" fill="url(#g3)"/>
+            <g opacity=".9">
+              <rect x="70" y="120" width="150" height="230" rx="22" fill="#0C0E30" stroke="rgba(255,255,255,.16)"/>
+              <rect x="86" y="150" width="118" height="118" rx="12" fill="url(#g3b)" opacity=".55"/>
+              <rect x="86" y="284" width="86" height="9" rx="4.5" fill="#fff" opacity=".7"/>
+              <rect x="86" y="302" width="58" height="8" rx="4" fill="#fff" opacity=".25"/>
+              <rect x="86" y="322" width="118" height="16" rx="8" fill="#3E6BFF" opacity=".9"/>
+            </g>
+            <g opacity=".9">
+              <rect x="245" y="90" width="150" height="230" rx="22" fill="#0C0E30" stroke="rgba(62,107,255,.45)"/>
+              <rect x="261" y="120" width="118" height="118" rx="12" fill="#131846"/>
+              <path d="M275 210l24-34 20 24 18-26 22 36z" fill="url(#g3b)"/>
+              <circle cx="292" cy="150" r="12" fill="#9B87F5" opacity=".8"/>
+              <rect x="261" y="254" width="92" height="9" rx="4.5" fill="#fff" opacity=".7"/>
+              <rect x="261" y="272" width="64" height="8" rx="4" fill="#fff" opacity=".25"/>
+            </g>
+            <g opacity=".55">
+              <rect x="420" y="140" width="150" height="230" rx="22" fill="#0C0E30" stroke="rgba(255,255,255,.12)"/>
+              <rect x="436" y="170" width="118" height="118" rx="12" fill="#131846"/>
+              <rect x="436" y="304" width="78" height="9" rx="4.5" fill="#fff" opacity=".45"/>
+            </g>
+            <path d="M320 40l14 36 36 14-36 14-14 36-14-36-36-14 36-14z" fill="#fff" opacity=".16"/>
+            <text x="70" y="404" font-family="monospace" font-size="12" letter-spacing="5" fill="#9B87F5">MARÉ ALTA · SOCIAL + TRÁFEGO PAGO</text>
+          </svg>
+        </div>
+        <div class="work__body">
+          <div class="work__meta"><span class="chip">Social media</span><span class="chip">Tráfego pago</span><span class="chip">Conteúdo</span></div>
+          <h3>Maré Alta Surf House</h3>
+          <p>Reposicionamento de conteúdo e campanhas de verão para uma surf house no litoral: identidade de feed, criativos de anúncio e calendário de 90 dias.</p>
+          <div class="work__stats">
+            <div><span>Alcance</span><b>+430%</b></div>
+            <div><span>ROAS</span><b>6,4×</b></div>
+          </div>
+          <a href="#contato" class="link-u">Planejar minha campanha <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+      </article>
+    </div>
+
+    <!-- Antes / Depois -->
+    <div style="margin-top:clamp(48px,6vw,90px)">
+      <div class="sec-head" style="margin-bottom:34px">
+        <div>
+          <p class="eyebrow rv">04.1 — Antes &amp; depois</p>
+          <h2 class="rv rv-d1" style="font-size:clamp(30px,4vw,54px)">O mesmo negócio.<br>Outra <span class="grad">percepção</span>.</h2>
+        </div>
+        <p class="rv rv-d2">Arraste para comparar a presença digital antes da Skyline e depois do redesign de marca e site.</p>
+      </div>
+
+      <div class="ba rv" id="ba" style="--pos:50%">
+        <div class="ba__layer ba__before">
+          <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <rect width="800" height="450" fill="#16182A"/>
+            <rect x="0" y="0" width="800" height="62" fill="#24263B"/>
+            <text x="30" y="40" font-family="Georgia,serif" font-size="24" fill="#D8D8E2">Padaria Pão &amp; Cia</text>
+            <g font-family="Arial,sans-serif" font-size="13" fill="#A9ABBF">
+              <text x="300" y="40">Home</text><text x="360" y="40">Sobre</text><text x="420" y="40">Produtos</text><text x="500" y="40">Contato</text>
+            </g>
+            <rect x="30" y="92" width="480" height="180" fill="#2C2E45"/>
+            <text x="52" y="140" font-family="Georgia,serif" font-size="26" fill="#C9CBD9">Bem-vindo ao nosso site!</text>
+            <text x="52" y="172" font-family="Arial,sans-serif" font-size="13" fill="#8E90A6">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</text>
+            <text x="52" y="192" font-family="Arial,sans-serif" font-size="13" fill="#8E90A6">Sed do eiusmod tempor incididunt ut labore et dolore.</text>
+            <rect x="52" y="216" width="120" height="30" fill="#7A3B3B"/>
+            <text x="76" y="236" font-family="Arial,sans-serif" font-size="12" fill="#EDEDF2">Saiba mais</text>
+            <g fill="#2C2E45">
+              <rect x="540" y="92" width="230" height="84"/><rect x="540" y="188" width="230" height="84"/>
+              <rect x="30" y="292" width="230" height="120"/><rect x="280" y="292" width="230" height="120"/><rect x="540" y="292" width="230" height="120"/>
+            </g>
+            <g font-family="Arial,sans-serif" font-size="11" fill="#6F7189">
+              <text x="558" y="126">Sem hierarquia visual</text><text x="558" y="222">Textos genéricos</text>
+              <text x="48" y="330">Fotos desalinhadas</text><text x="298" y="330">Paleta inconsistente</text><text x="558" y="330">Sem chamada de ação</text>
+            </g>
+          </svg>
+        </div>
+        <div class="ba__layer ba__after">
+          <svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <linearGradient id="ba1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D1038"/><stop offset="1" stop-color="#182060"/></linearGradient>
+              <linearGradient id="ba2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3E6BFF"/><stop offset="1" stop-color="#9B87F5"/></linearGradient>
+            </defs>
+            <rect width="800" height="450" fill="url(#ba1)"/>
+            <g opacity=".12" stroke="#fff"><path d="M0 112h800M0 225h800M0 337h800M200 0v450M400 0v450M600 0v450"/></g>
+            <circle cx="660" cy="90" r="120" fill="#3E6BFF" opacity=".16"/>
+            <path d="M60 44l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#3E6BFF"/>
+            <text x="94" y="72" font-family="Futura,Century Gothic,sans-serif" font-size="20" letter-spacing="7" fill="#fff">PÃO &amp; CIA</text>
+            <g font-family="Inter,Helvetica,sans-serif" font-size="12.5" fill="rgba(255,255,255,.62)">
+              <text x="470" y="70">Menu</text><text x="530" y="70">Nossa história</text><text x="640" y="70">Encomendas</text>
+            </g>
+            <rect x="716" y="52" width="60" height="26" rx="13" fill="url(#ba2)"/>
+            <text x="60" y="188" font-family="Futura,Century Gothic,sans-serif" font-size="46" letter-spacing="-1" fill="#fff">Pão quente,</text>
+            <text x="60" y="238" font-family="Futura,Century Gothic,sans-serif" font-size="46" letter-spacing="-1" fill="url(#ba2)">marca viva.</text>
+            <text x="60" y="276" font-family="Inter,Helvetica,sans-serif" font-size="13.5" fill="rgba(255,255,255,.6)">Fermentação natural, fornadas a cada duas horas.</text>
+            <rect x="60" y="302" width="150" height="38" rx="19" fill="url(#ba2)"/>
+            <text x="88" y="326" font-family="Inter,Helvetica,sans-serif" font-size="12.5" fill="#fff">Encomendar agora</text>
+            <rect x="224" y="302" width="130" height="38" rx="19" fill="none" stroke="rgba(255,255,255,.28)"/>
+            <text x="248" y="326" font-family="Inter,Helvetica,sans-serif" font-size="12.5" fill="rgba(255,255,255,.8)">Ver menu</text>
+            <g>
+              <rect x="470" y="150" width="300" height="180" rx="18" fill="#0E1136" stroke="rgba(255,255,255,.14)"/>
+              <rect x="492" y="174" width="120" height="120" rx="12" fill="url(#ba2)" opacity=".35"/>
+              <rect x="630" y="182" width="118" height="10" rx="5" fill="#fff" opacity=".8"/>
+              <rect x="630" y="204" width="86" height="8" rx="4" fill="#fff" opacity=".3"/>
+              <rect x="630" y="240" width="60" height="20" rx="10" fill="#3E6BFF"/>
+              <text x="492" y="316" font-family="monospace" font-size="10.5" letter-spacing="3" fill="#9B87F5">CARDÁPIO DIGITAL · QR CODE · DELIVERY</text>
+            </g>
+            <g font-family="monospace" font-size="11" letter-spacing="3" fill="rgba(255,255,255,.42)">
+              <text x="60" y="392">+312% ENCOMENDAS</text><text x="300" y="392">4.9 ★ AVALIAÇÃO</text><text x="520" y="392">1.2s CARREGAMENTO</text>
+            </g>
+          </svg>
+        </div>
+        <span class="ba__tag ba__tag--l">Antes</span>
+        <span class="ba__tag ba__tag--r">Depois</span>
+        <div class="ba__line"></div>
+        <div class="ba__handle"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-sliders"/></svg></div>
+        <span class="ba__hint">Arraste ←→</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NÚMEROS ============ -->
+<section id="numeros" style="padding-block:clamp(60px,8vw,110px)" aria-label="Resultados da Skyline">
+  <div class="container">
+    <div class="stats rv">
+      <div class="stat"><b><span data-count="120">0</span>+</b><span>Projetos entregues</span></div>
+      <div class="stat"><b><span data-count="48">0</span></b><span>Marcas construídas</span></div>
+      <div class="stat"><b><span data-count="97">0</span>%</b><span>Clientes que retornam</span></div>
+      <div class="stat"><b><span data-count="5">0</span> anos</b><span>De estúdio</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEPOIMENTOS ============ -->
+<section id="depoimentos" aria-labelledby="dep-title">
+  <div class="container">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow rv">05 — Clientes</p>
+        <h2 id="dep-title" class="rv rv-d1">Quem já<br>ganhou <span class="outline">forma</span>.</h2>
+      </div>
+      <p class="rv rv-d2">Depoimentos de quem contratou branding, site e mídia com a gente — e voltou para o próximo projeto.</p>
+    </div>
+
+    <div class="quotes">
+      <blockquote class="quote rv">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <p>A Skyline entregou muito além de um logotipo. Recebemos um sistema de marca completo, com manual, templates e um site que finalmente parece com o que a gente sempre quis ser.</p>
+        <footer>
+          <span class="avatar" aria-hidden="true">MC</span>
+          <div><b>Marina Castro</b><span>Fundadora · Aurora Café</span></div>
+        </footer>
+        <div class="stars" aria-label="5 de 5">
+          <svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        </div>
+      </blockquote>
+
+      <blockquote class="quote rv rv-d1">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <p>Processo organizado, prazos cumpridos e relatório que eu realmente entendo. Em quatro meses o tráfego orgânico triplicou e o custo por lead caiu pela metade.</p>
+        <footer>
+          <span class="avatar" aria-hidden="true">RF</span>
+          <div><b>Rafael Fontes</b><span>Sócio · Nova Finanças</span></div>
+        </footer>
+        <div class="stars" aria-label="5 de 5">
+          <svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        </div>
+      </blockquote>
+
+      <blockquote class="quote rv rv-d2">
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <p>Nosso feed virou vitrine. Os criativos de anúncio são os melhores que já tivemos: pararam de parecer propaganda e começaram a parecer conteúdo que as pessoas salvam.</p>
+        <footer>
+          <span class="avatar" aria-hidden="true">JD</span>
+          <div><b>João Duarte</b><span>Diretor · Maré Alta Surf House</span></div>
+        </footer>
+        <div class="stars" aria-label="5 de 5">
+          <svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg><svg viewBox="0 0 24 24"><use href="#i-star"/></svg>
+        </div>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="container faq">
+    <div>
+      <p class="eyebrow rv">06 — Dúvidas</p>
+      <h2 id="faq-title" class="rv rv-d1" style="font-size:clamp(34px,4.4vw,58px)">Perguntas<br>frequentes.</h2>
+      <p class="rv rv-d2" style="color:var(--ink-2);max-width:34ch;margin-top:22px">Não encontrou o que procurava? Fale direto com a gente — respondemos em até 1 dia útil.</p>
+      <a href="#contato" class="btn rv rv-d3" style="margin-top:26px" data-magnetic><span>Falar com o estúdio</span><svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+
+    <div class="faq__list rv rv-d1">
+      <details open>
+        <summary>Quanto custa um projeto com a Skyline?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Trabalhamos com escopo fechado por projeto e também com mensalidades de acompanhamento. Uma identidade visual parte de R$ 3.500, um site institucional de R$ 2.800 e planos de marketing digital a partir de R$ 1.500/mês. Após o briefing enviamos uma proposta detalhada, com fases, prazos e valores discriminados.</p>
+      </details>
+      <details>
+        <summary>Qual é o prazo médio de entrega?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Branding leva de 3 a 5 semanas. Sites de 4 a 8 semanas, dependendo do número de páginas e integrações. Projetos completos de marca + site + campanha costumam ficar entre 8 e 12 semanas. Toda proposta traz um cronograma com marcos de aprovação.</p>
+      </details>
+      <details>
+        <summary>Vocês atendem empresas de outras cidades?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Sim. Somos de Guaratuba (PR) e atendemos todo o Brasil de forma remota, com reuniões por vídeo, quadro de projeto compartilhado e entregas semanais. Para fotografia e ativações presenciais no litoral do Paraná, vamos até você.</p>
+      </details>
+      <details>
+        <summary>Já tenho logotipo. Preciso refazer tudo?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Não necessariamente. Começamos por uma auditoria de marca: se o logotipo sustenta o posicionamento desejado, trabalhamos em cima dele com refinamento, sistema de aplicação e consistência. Se ele limita a marca, propomos um redesenho com transição planejada.</p>
+      </details>
+      <details>
+        <summary>Quais arquivos e acessos eu recebo?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Tudo é seu: arquivos-fonte (AI, PSD, FIG), exports em todos os formatos, manual de marca em PDF, código e domínio do site, contas de anúncio e painéis de medição. Nada fica preso com o estúdio.</p>
+      </details>
+      <details>
+        <summary>Como funciona o pagamento?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Projetos: 50% no início e 50% na entrega final, ou em parcelas alinhadas às fases. Mensalidades: cobrança no dia acordado, sem fidelidade obrigatória — pedimos apenas 30 dias de aviso para encerramento.</p>
+      </details>
+      <details>
+        <summary>Vocês dão suporte depois do lançamento?<span class="plus" aria-hidden="true"></span></summary>
+        <p class="faq__a">Sim. Todo site sai com 30 dias de suporte inclusos para ajustes e dúvidas. Depois disso, oferecemos planos de manutenção, evolução contínua e gestão de campanhas com relatório mensal.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTATO ============ -->
+<section id="contato" aria-labelledby="contato-title">
+  <div class="container contact">
+    <div>
+      <p class="eyebrow rv">07 — Contato</p>
+      <h2 id="contato-title" class="rv rv-d1">Vamos dar<br><span class="grad">forma</span> à sua<br>ideia?</h2>
+      <p class="rv rv-d2" style="color:var(--ink-2);max-width:40ch;margin-top:24px">Conte o que você precisa. Em até 1 dia útil retornamos com próximos passos, prazo estimado e faixa de investimento.</p>
+
+      <div class="contact__info rv rv-d3">
+        <a class="cinfo" href="mailto:ola@skyline.studio">
+          <i><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mail"/></svg></i>
+          <div><span>E-mail</span><b>ola@skyline.studio</b></div>
+        </a>
+        <a class="cinfo" href="tel:+5541999999999">
+          <i><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg></i>
+          <div><span>WhatsApp</span><b>+55 41 99999-9999</b></div>
+        </a>
+        <div class="cinfo">
+          <i><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pin"/></svg></i>
+          <div><span>Estúdio</span><b>Guaratuba · Paraná · Brasil</b></div>
+        </div>
+        <div class="cinfo">
+          <i><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-star"/></svg></i>
+          <div><span>Atendimento</span><b>Seg–Sex · 9h às 18h</b></div>
+        </div>
+      </div>
+    </div>
+
+    <form class="form rv rv-d2" id="form" novalidate>
+      <div class="form__row">
+        <div class="field">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
+          <small>Diga como podemos te chamar.</small>
+        </div>
+        <div class="field">
+          <label for="empresa">Empresa</label>
+          <input id="empresa" name="empresa" type="text" placeholder="Nome do negócio" autocomplete="organization">
+          <small>&nbsp;</small>
+        </div>
+      </div>
+      <div class="form__row">
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" placeholder="voce@empresa.com" autocomplete="email" required>
+          <small>Informe um e-mail válido.</small>
+        </div>
+        <div class="field">
+          <label for="telefone">WhatsApp</label>
+          <input id="telefone" name="telefone" type="tel" placeholder="(41) 99999-9999" autocomplete="tel">
+          <small>&nbsp;</small>
+        </div>
+      </div>
+      <div class="field">
+        <label for="servico">Serviço de interesse</label>
+        <select id="servico" name="servico" required>
+          <option value="" selected disabled>Selecione uma opção</option>
+          <option>Branding &amp; Identidade</option>
+          <option>Design Gráfico</option>
+          <option>Site ou E-commerce</option>
+          <option>Marketing Digital / Tráfego pago</option>
+          <option>Social Media</option>
+          <option>Motion &amp; Conteúdo</option>
+          <option>Pacote completo (marca + site + mídia)</option>
+        </select>
+        <small>Escolha o serviço para direcionar sua mensagem.</small>
+      </div>
+      <div class="field">
+        <label for="orcamento">Faixa de investimento</label>
+        <select id="orcamento" name="orcamento">
+          <option value="" selected disabled>Selecione (opcional)</option>
+          <option>Até R$ 3.000</option>
+          <option>R$ 3.000 – R$ 8.000</option>
+          <option>R$ 8.000 – R$ 20.000</option>
+          <option>Acima de R$ 20.000</option>
+          <option>Mensalidade recorrente</option>
+        </select>
+        <small>&nbsp;</small>
+      </div>
+      <div class="field">
+        <label for="msg">Sobre o projeto</label>
+        <textarea id="msg" name="msg" placeholder="Conte o contexto, o objetivo e o prazo desejado…" required></textarea>
+        <small>Escreva ao menos algumas palavras sobre o projeto.</small>
+      </div>
+      <button type="submit" class="btn btn--solid magnetic" data-magnetic>
+        <span>Enviar pelo WhatsApp</span>
+        <svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg>
+      </button>
+      <p class="form__note">Seus dados são usados apenas para responder ao contato. Sem spam, sem repasse.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FINAL ============ -->
+<section class="finale" aria-labelledby="finale-title">
+  <div class="finale__glow" aria-hidden="true"></div>
+  <div class="container" style="position:relative">
+    <svg class="finale__sky sym-anim" viewBox="0 0 220 150" aria-hidden="true"><use href="#sky"/></svg>
+    <p class="eyebrow eyebrow--star rv" style="justify-content:center">
+      <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" style="color:var(--blue)"><use href="#i-star"/></svg>
+      Skyline — Ideias que ganham forma
+    </p>
+    <h2 id="finale-title" class="rv rv-d1">SUA MARCA<br>ACIMA DO <span class="grad">HORIZONTE</span></h2>
+    <p class="rv rv-d2">Identidade, design, site e mídia trabalhando na mesma direção — porque o céu é o limite.</p>
+    <div class="finale__actions rv rv-d3">
+      <a href="#contato" class="btn btn--solid magnetic" data-magnetic><span>Solicitar proposta</span><svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="#trabalhos" class="btn magnetic" data-magnetic><span>Ver portfólio</span><svg class="arrow" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="brand">
+          <svg class="brand__sky" viewBox="0 0 220 150" aria-hidden="true"><use href="#sky"/></svg>
+          <span class="wm" style="font-size:15px">SKYLIN<svg viewBox="0 0 34 26" aria-hidden="true"><use href="#bars"/></svg></span>
+        </a>
+        <p>Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Ideias que ganham forma.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-insta"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg></a>
+          <a href="#" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-behance"/></svg></a>
+          <a href="#" aria-label="Dribbble"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-dribbble"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Branding</a></li>
+          <li><a href="#servicos">Design gráfico</a></li>
+          <li><a href="#servicos">Sites &amp; e-commerce</a></li>
+          <li><a href="#servicos">Marketing digital</a></li>
+          <li><a href="#servicos">Social media</a></li>
+          <li><a href="#servicos">Motion</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Estúdio</h4>
+        <ul>
+          <li><a href="#estudio">Sobre</a></li>
+          <li><a href="#processo">Processo</a></li>
+          <li><a href="#trabalhos">Trabalhos</a></li>
+          <li><a href="#depoimentos">Clientes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:ola@skyline.studio">ola@skyline.studio</a></li>
+          <li><a href="tel:+5541999999999">+55 41 99999-9999</a></li>
+          <li><a href="#contato">Solicitar proposta</a></li>
+          <li><a href="#">Guaratuba · PR</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="lightline" style="margin-top:clamp(44px,6vw,84px)" aria-hidden="true"></div>
+    <div class="footer__mark wm" aria-hidden="true">SKYLIN<svg viewBox="0 0 34 26"><use href="#bars"/></svg></div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Skyline Estúdio Criativo. Todos os direitos reservados.</span>
+      <nav aria-label="Links legais">
+        <a href="#">Política de privacidade</a>
+        <a href="#">Termos de uso</a>
+        <a href="#top">Voltar ao topo ↑</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</div><!-- /wrap -->
+
+<!-- Cursor / toast / topo -->
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<button class="totop" id="totop" aria-label="Voltar ao topo"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-up"/></svg></button>
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-check"/></svg>
+  <span id="toastMsg">Copiado!</span>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
