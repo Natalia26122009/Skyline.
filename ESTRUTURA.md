@@ -49,7 +49,7 @@ skyline-site/
 - **Lead:** `Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Estratégia, criatividade e tecnologia para marcas que querem ultrapassar a linha do horizonte.`
 - **Botões:** `Começar um projeto` (sólido) · `Ver trabalhos` (contorno)
 - **Provas (3):** `Entregas semanais` · `Escopo e preço transparentes` · `Suporte pós-lançamento`
-- **Imagem:** `estrela-cromada.png` flutuando (blend screen, animação 9s)
+- **Imagem:** `estrela-cromada.png` flutuando (PNG transparente, animação 9s)
 
 ### 3 · Marquee (`.marquee`) — faixa infinita
 `BRANDING · DESIGN GRÁFICO · SITES & E-COMMERCE · TRÁFEGO PAGO · SOCIAL MEDIA · MOTION · SEO · IDENTIDADE VISUAL`
@@ -63,7 +63,7 @@ skyline-site/
 - **Texto 2:** `Cada projeto começa por uma pergunta simples: o que essa marca precisa que as pessoas sintam, entendam e façam? A partir daí definimos território visual, hierarquia, tom de voz e os indicadores que vão provar se a comunicação está funcionando.`
 - **Texto 3:** `Trabalhamos em ciclos curtos, com entregas visíveis a cada semana. Você acompanha o processo, participa das decisões e recebe arquivos organizados, manuais de marca e um site pronto para crescer junto com o negócio.`
 - **Tags finais:** Futurismo sofisticado · Minimalismo expressivo · Design editorial · Geometria abstrata
-- **Imagem:** `fita-cromada.png` vertical à direita (blend screen, some abaixo de 1100px)
+- **Imagem:** `fita-cromada.png` vertical à direita (PNG transparente, some abaixo de 1100px)
 
 ### 5 · Serviços (`section#servicos`) — 6 cards
 **Cabeçalho:** eyebrow `02 — Serviços` · H2 `O que a Skyline constrói com você.` · sub: `Seis frentes integradas. Contrate uma ou combine todas — a marca continua coerente do primeiro rascunho ao último anúncio.`
@@ -183,7 +183,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 | **Favicon** | data-URI SVG | aba do navegador | `<link rel="icon">` |
 | **Ícones de UI** (seta, check, mail, phone, pin, sliders, redes…) | SVG sprite `#i-*` | botões, infos, social | sprite inline |
 
-*Técnica dos renders:* fundo preto + `mix-blend-mode: screen` → o preto desaparece sobre o navy, sem recorte manual.
+*Técnica dos renders:* PNG com fundo transparente (o preto do render original foi convertido em transparência). Ao trocar uma imagem, use um PNG já sem fundo — `mix-blend-mode` não funciona dentro dos containers com `z-index`.
 
 ---
 

@@ -1,27 +1,77 @@
-# Planner — 2027
+# SKYLINE ✦ — site oficial do estúdio
 
-Planner pessoal em português, criado com HTML, CSS e JavaScript puro. Reúne agenda semanal em blocos de horário, calendário anual, metas, acompanhamento de hábitos e espaço de diário. Na seção **Cores do planner**, cada pessoa pode escolher entre oito paletas, da Midnight Blue às opções costeira, verde, rosada, terrosa, ensolarada, cítrica e violeta; a escolha é salva neste dispositivo.
+> **Skyline — O céu é o limite.**
+> Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites.
 
-## Rodar localmente
+Landing page de página única construída sobre o **guia de identidade visual v2** da marca:
+navy profundo `#0A0B2A`, azul elétrico `#3E6BFF`, violeta `#9B87F5`, lumen `#7FB0FF`,
+logo *estrela sobre a linha do horizonte* com o **E em barras**, tipografia
+Montserrat / Space Mono / Fraunces Italic e renders *chrome / liquid glass*.
 
-Não há build nem dependências.
+---
+
+## ▶ Rodar localmente
+
+Não há build nem dependências — é HTML/CSS/JS puro.
 
 ```bash
+# opção 1: abrir direto no navegador
+open index.html            # macOS
+xdg-open index.html        # Linux
+
+# opção 2: servidor local
 python3 -m http.server 8080
-# abra http://localhost:8080
+# → http://localhost:8080
 ```
 
-## O que dá para fazer
+## 📁 Estrutura
 
-- Visão geral anual com indicadores, plano do dia, hidratação rápida, gráficos mensais, metas por área e mapa de atividade do ano.
-- Navegar entre semanas e meses de 2027 (agenda semanal em uma aba própria).
-- Criar metas, acompanhar o progresso e comparar resultados em gráficos interativos.
-- Criar hábitos, marcar os dias em que foram feitos e registrar copos de água.
-- Usar ciclos Pomodoro de foco e pausas para estudo.
-- Montar um Vision Board com frases e imagens próprias.
-- Registrar prioridades e anotações diárias.
-- Personalizar as cores e ocultar/mostrar abas do menu conforme sua rotina.
-- Guardar os dados automaticamente no navegador (`localStorage`) e, depois de configurar o Supabase, entrar com conta real e sincronizar seus dados entre dispositivos.
-- Baixar um backup JSON ou imprimir a página atual.
+```
+.
+├── index.html        ← site (estrutura + textos; puxa css/, js/ e img/)
+├── css/styles.css    ← todo o estilo (tokens da marca no :root)
+├── js/script.js      ← todas as interações (reveal, comparador, form → WhatsApp…)
+├── img/
+│   ├── estrela-cromada.png   ← render chrome 3D (hero)
+│   └── fita-cromada.png      ← metal líquido (seção Estúdio)
+├── standalone.html   ← VERSÃO ARQUIVO ÚNICO: tudo embutido (CSS, JS, imagens em base64)
+├── ESTRUTURA.md      ← mapa completo: seções, textos, imagens e arquitetura do código
+└── .gitignore
+```
 
-Sem configurar o Supabase, os dados ficam neste dispositivo e neste navegador; use **Exportar meu planner** para salvar uma cópia. Para ativar login e sincronização reais, siga `SUPABASE_SETUP.md`.
+> Quer hospedar sem pasta nenhuma? Suba só o `standalone.html` (renomeie para `index.html`) — ele funciona sozinho.
+
+## 🌐 Publicar no GitHub Pages (2 min)
+
+1. No repositório, abra **Settings → Pages**.
+2. Em *Build and deployment*, escolha **Source: Deploy from a branch**.
+3. Branch: `main` · Folder: `/ (root)` → **Save**.
+4. Em ~1 minuto o site estará em `https://SEU-USUARIO.github.io/NOME-DO-REPO/`.
+
+## ✏️ Personalizar antes de ir pro ar
+
+| O quê | Onde |
+|---|---|
+| Número do WhatsApp do formulário | `js/script.js` → `var PHONE = "5541999999999"` |
+| E-mail e telefone visíveis | `index.html` → seção `#contato` e footer |
+| Redes sociais | `index.html` → bloco `.socials` (troque os `href="#"`) |
+| Cases, métricas e depoimentos | `index.html` → seções `#trabalhos` e `#depoimentos` |
+| Preços do FAQ | `index.html` → primeira `<details>` de `#faq` |
+| Cores / easing / fontes | `css/styles.css` → bloco `:root` |
+| Logo (estrela + arco + barras) | `index.html` → sprite `<defs>` no topo (`#sky`, `#bars`) |
+
+## 🧩 Seções da página
+
+Navbar · Hero (nome da marca + tagline) · Marquee · Estúdio/Manifesto · 6 Serviços ·
+Processo em 4 etapas · 3 Cases + comparador **antes/depois** arrastável · Números animados ·
+Depoimentos · FAQ · Contato (formulário → WhatsApp) · CTA final · Footer com wordmark gigante.
+
+## ♿ Performance & acessibilidade
+
+Zero frameworks, zero chamadas de runtime (fontes via Google Fonts com fallback de sistema),
+SVG vetorial no lugar de imagens sempre que possível, `prefers-reduced-motion` respeitado,
+foco visível, HTML semântico com ARIA e contraste AA nos textos.
+
+---
+
+© 2026 Skyline Estúdio Criativo — Guaratuba · Paraná · Brasil
