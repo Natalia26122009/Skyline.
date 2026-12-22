@@ -155,7 +155,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 - **Coluna Estúdio:** Sobre · Processo · Trabalhos · Clientes · FAQ
 - **Coluna Contato:** ola@skyline.studio · +55 41 99999-9999 · Solicitar proposta · Guaratuba · PR
 - **Wordmark gigante:** `SKYLIN` + barras em fade vertical + `lightline` acima
-- **Rodapé:** `© 2026 Skyline Estúdio Criativo. Todos os direitos reservados.` · Política de privacidade · Termos de uso · Voltar ao topo ↑
+- **Rodapé:** `© 2026 Skyline Estúdio Criativo. Todos os direitos reservados.` · Voltar ao topo ↑
 
 ### Overlays globais
 - Cursor personalizado (ponto + anel que cresce em elementos interativos; some em touch)

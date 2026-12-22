@@ -108,7 +108,7 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;letter-spacing:-.035
 .eyebrow--star::before{display:none}
 .eyebrow--star{display:block;text-align:center}
 .eyebrow--star svg{display:inline-block;vertical-align:-2px;margin-right:8px}
-.sec-head{display:flex;flex-wrap:wrap;gap:clamp(24px,5vw,72px);align-items:flex-end;justify-content:space-between;margin-bottom:clamp(44px,6vw,84px)}
+.sec-head{display:flex;flex-wrap:wrap;gap:20px clamp(24px,5vw,72px);align-items:flex-end;justify-content:space-between;margin-bottom:clamp(44px,6vw,84px)}
 .sec-head h2{font-size:clamp(38px,6.4vw,86px);max-width:16ch}
 .sec-head p{max-width:44ch;color:var(--ink-2);margin:0;font-size:clamp(15px,1.15vw,17.5px)}
 .outline{color:transparent;-webkit-text-stroke:1.4px rgba(255,255,255,.42)}
@@ -372,7 +372,7 @@ details[open] summary{color:var(--blue-soft)}
 .footer__grid{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,.8fr));gap:clamp(28px,4vw,56px)}
 .footer__grid h4{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:400;margin-bottom:18px}
 .footer__grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
-.footer__grid li a{font-size:14.4px;color:var(--ink-2);transition:.3s}
+.footer__grid li a,.footer__grid li span{font-size:14.4px;color:var(--ink-2);transition:.3s}
 .footer__grid li a:hover{color:#fff;padding-left:5px}
 .footer__brand p{color:var(--ink-2);font-size:14.6px;max-width:38ch;margin:18px 0 24px}
 .socials{display:flex;gap:9px}
@@ -787,7 +787,7 @@ html{scroll-behavior:smooth}
           <li>Landing pages de alta conversão</li>
           <li>Sites institucionais e portfólios</li>
           <li>Lojas virtuais e integrações</li>
-          <li>Performance, SEO técnico e CMS</li>
+          <li>Performance, SEO (aparecer no Google) e CMS</li>
         </ul>
       </article>
 
@@ -798,7 +798,7 @@ html{scroll-behavior:smooth}
         <p>Tráfego pago e orgânico guiados por dado. Criativos testados, públicos segmentados e leitura clara de resultado.</p>
         <ul>
           <li>Meta Ads, Google Ads e TikTok</li>
-          <li>SEO e marketing de conteúdo</li>
+          <li>SEO (aparecer no Google) e conteúdo</li>
           <li>Funil, CRM e automação</li>
           <li>Relatórios de performance</li>
         </ul>
@@ -826,7 +826,7 @@ html{scroll-behavior:smooth}
     <div class="sec-head">
       <div>
         <p class="eyebrow rv">03 — Processo</p>
-        <h2 id="processo-title" class="rv rv-d1">Do briefing<br>ao <span class="outline">lançamento</span>.</h2>
+        <h2 id="processo-title" class="rv rv-d1">Do briefing<br>ao <span class="grad">lançamento</span>.</h2>
       </div>
       <p class="rv rv-d2">Um método claro, com entregas semanais e critérios objetivos de aprovação. Sem mistério, sem retrabalho infinito.</p>
     </div>
@@ -1018,9 +1018,9 @@ html{scroll-behavior:smooth}
     <div class="sec-head">
       <div>
         <p class="eyebrow rv">05 — Clientes</p>
-        <h2 id="dep-title" class="rv rv-d1">Quem já<br>ganhou <span class="outline">forma</span>.</h2>
+        <h2 id="dep-title" class="rv rv-d1">Quem já<br>ganhou <span class="grad">forma</span>.</h2>
       </div>
-      <p class="rv rv-d2">Depoimentos de quem contratou branding, site e mídia com a gente — e voltou para o próximo projeto.</p>
+      <p class="rv rv-d2">Depoimentos de quem contratou branding, site e mídia com a gente.</p>
     </div>
 
     <div class="quotes">
@@ -1038,7 +1038,7 @@ html{scroll-behavior:smooth}
 
       <blockquote class="quote rv rv-d1 c-cyan">
         <span class="quote__mark" aria-hidden="true">“</span>
-        <p>Processo organizado, prazos cumpridos e relatório que eu realmente entendo. Em quatro meses o tráfego orgânico triplicou e o custo por lead caiu pela metade.</p>
+        <p>Processo organizado, prazos cumpridos e relatório que eu realmente entendo.</p>
         <footer>
           <span class="avatar" aria-hidden="true">RF</span>
           <div><b>Rafael Fontes</b><span>Sócio · Nova Finanças</span></div>
@@ -1257,7 +1257,7 @@ html{scroll-behavior:smooth}
           <li><a href="mailto:ola@skyline.studio">ola@skyline.studio</a></li>
           <li><a href="tel:+5541999999999">+55 41 99999-9999</a></li>
           <li><a href="#contato">Solicitar proposta</a></li>
-          <li><a href="#">Guaratuba · PR</a></li>
+          <li><span>Guaratuba · PR</span></li>
         </ul>
       </div>
     </div>
@@ -1267,9 +1267,7 @@ html{scroll-behavior:smooth}
 
     <div class="footer__bottom">
       <span>© <span id="year">2026</span> Skyline Estúdio Criativo. Todos os direitos reservados.</span>
-      <nav aria-label="Links legais">
-        <a href="#">Política de privacidade</a>
-        <a href="#">Termos de uso</a>
+      <nav aria-label="Atalhos">
         <a href="#top">Voltar ao topo ↑</a>
       </nav>
     </div>
@@ -1406,11 +1404,24 @@ html{scroll-behavior:smooth}
       ba.style.setProperty("--pos", p + "%");
       ba.classList.add("moved");
     }
-    ba.addEventListener("pointerdown", function(e){ dragging = true; ba.setPointerCapture(e.pointerId); setPos(e.clientX); });
-    ba.addEventListener("pointermove", function(e){ if(dragging) setPos(e.clientX); });
-    ["pointerup","pointercancel"].forEach(function(ev){
-      ba.addEventListener(ev, function(){ dragging = false; });
+    // no toque, só move a barra se o dedo andar de lado (ou só encostar e soltar): rolar a página não mexe nela
+    var touch = null;
+    function startDrag(e){ dragging = true; ba.setPointerCapture(e.pointerId); setPos(e.clientX); }
+    ba.addEventListener("pointerdown", function(e){
+      if(e.pointerType === "touch"){ touch = {x:e.clientX, y:e.clientY}; return; }
+      startDrag(e);
     });
+    ba.addEventListener("pointermove", function(e){
+      if(touch){
+        var dx = Math.abs(e.clientX - touch.x), dy = Math.abs(e.clientY - touch.y);
+        if(dx > 6 && dx > dy){ touch = null; startDrag(e); }
+      } else if(dragging){ setPos(e.clientX); }
+    });
+    ba.addEventListener("pointerup", function(e){
+      if(touch && Math.abs(e.clientY - touch.y) < 10) setPos(e.clientX);
+      touch = null; dragging = false;
+    });
+    ba.addEventListener("pointercancel", function(){ touch = null; dragging = false; });
     ba.addEventListener("keydown", function(e){
       var current = parseFloat(getComputedStyle(ba).getPropertyValue("--pos")) || 50;
       if(e.key === "ArrowLeft"){ ba.style.setProperty("--pos", Math.max(2,current-4) + "%"); ba.classList.add("moved"); e.preventDefault(); }

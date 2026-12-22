@@ -117,11 +117,24 @@
       ba.style.setProperty("--pos", p + "%");
       ba.classList.add("moved");
     }
-    ba.addEventListener("pointerdown", function(e){ dragging = true; ba.setPointerCapture(e.pointerId); setPos(e.clientX); });
-    ba.addEventListener("pointermove", function(e){ if(dragging) setPos(e.clientX); });
-    ["pointerup","pointercancel"].forEach(function(ev){
-      ba.addEventListener(ev, function(){ dragging = false; });
+    // no toque, só move a barra se o dedo andar de lado (ou só encostar e soltar): rolar a página não mexe nela
+    var touch = null;
+    function startDrag(e){ dragging = true; ba.setPointerCapture(e.pointerId); setPos(e.clientX); }
+    ba.addEventListener("pointerdown", function(e){
+      if(e.pointerType === "touch"){ touch = {x:e.clientX, y:e.clientY}; return; }
+      startDrag(e);
     });
+    ba.addEventListener("pointermove", function(e){
+      if(touch){
+        var dx = Math.abs(e.clientX - touch.x), dy = Math.abs(e.clientY - touch.y);
+        if(dx > 6 && dx > dy){ touch = null; startDrag(e); }
+      } else if(dragging){ setPos(e.clientX); }
+    });
+    ba.addEventListener("pointerup", function(e){
+      if(touch && Math.abs(e.clientY - touch.y) < 10) setPos(e.clientX);
+      touch = null; dragging = false;
+    });
+    ba.addEventListener("pointercancel", function(){ touch = null; dragging = false; });
     ba.addEventListener("keydown", function(e){
       var current = parseFloat(getComputedStyle(ba).getPropertyValue("--pos")) || 50;
       if(e.key === "ArrowLeft"){ ba.style.setProperty("--pos", Math.max(2,current-4) + "%"); ba.classList.add("moved"); e.preventDefault(); }
