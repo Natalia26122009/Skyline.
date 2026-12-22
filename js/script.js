@@ -43,27 +43,6 @@
   }, {threshold:.14, rootMargin:"0px 0px -8% 0px"});
   $$(".rv, .step").forEach(function(el){ io.observe(el); });
 
-  /* ---------- Contadores ---------- */
-  function animateCount(el){
-    var target = parseFloat(el.dataset.count) || 0;
-    if(reduce){ el.textContent = target; return; }
-    var dur = 1500, t0 = null;
-    function tick(ts){
-      if(!t0) t0 = ts;
-      var p = Math.min((ts - t0)/dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased);
-      if(p < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-  var cio = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){ animateCount(en.target); cio.unobserve(en.target); }
-    });
-  }, {threshold:.6});
-  $$("[data-count]").forEach(function(el){ cio.observe(el); });
-
   /* ---------- Marquee: duplica conteúdo para loop infinito ---------- */
   var mq = $("#marquee");
   if(mq){ mq.innerHTML += mq.innerHTML; }

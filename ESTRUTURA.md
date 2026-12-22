@@ -18,7 +18,9 @@ skyline-site/
     ├── css/styles.css          (37 KB — todo o estilo, comentado por blocos)
     ├── js/script.js            (11 KB — todas as interações)
     └── img/
-        ├── estrela-cromada.png (48 KB — render chrome oficial)
+        ├── antes.jpg           (comparador, lado esquerdo)
+        ├── depois.jpg          (comparador, lado direito)
+        ├── estrela-cromada.png (48 KB — não usada no momento)
         └── fita-cromada.png    (224 KB — render metal líquido oficial)
 ```
 
@@ -49,10 +51,9 @@ skyline-site/
 - **Lead:** `Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Estratégia, criatividade e tecnologia para marcas que querem ultrapassar a linha do horizonte.`
 - **Botões:** `Começar um projeto` (sólido) · `Ver trabalhos` (contorno)
 - **Provas (3):** `Entregas semanais` · `Escopo e preço transparentes` · `Suporte pós-lançamento`
-- **Imagem:** `estrela-cromada.png` flutuando (PNG transparente, animação 9s)
 
 ### 3 · Marquee (`.marquee`) — faixa infinita
-`BRANDING · DESIGN GRÁFICO · SITES & E-COMMERCE · TRÁFEGO PAGO · SOCIAL MEDIA · MOTION · SEO · IDENTIDADE VISUAL`
+`BRANDING · DESIGN GRÁFICO · SITES & E-COMMERCE · TRÁFEGO PAGO · SOCIAL MEDIA · SEO · IDENTIDADE VISUAL`
 (separados pela estrela de 4 pontas; pausa no hover; conteúdo duplicado via JS para loop)
 
 ### 4 · Estúdio / Manifesto (`section#estudio`)
@@ -65,8 +66,8 @@ skyline-site/
 - **Tags finais:** Futurismo sofisticado · Minimalismo expressivo · Design editorial · Geometria abstrata
 - **Imagem:** `fita-cromada.png` vertical à direita (PNG transparente, some abaixo de 1100px)
 
-### 5 · Serviços (`section#servicos`) — 6 cards
-**Cabeçalho:** eyebrow `02 — Serviços` · H2 `O que a Skyline constrói com você.` · sub: `Seis frentes integradas. Contrate uma ou combine todas — a marca continua coerente do primeiro rascunho ao último anúncio.`
+### 5 · Serviços (`section#servicos`) — 5 cards
+**Cabeçalho:** eyebrow `02 — Serviços` · H2 `O que a Skyline constrói com você.` · sub: `Cinco frentes integradas. Contrate uma ou combine todas — a marca continua coerente do primeiro rascunho ao último anúncio.`
 
 | # | Card | Descrição | Lista |
 |---|---|---|---|
@@ -75,7 +76,6 @@ skyline-site/
 | 03 | **Sites & E-commerce** | Experiências digitais rápidas, responsivas e otimizadas para conversão — com acabamento de estúdio, não de template. | Landing pages de alta conversão · Sites institucionais e portfólios · Lojas virtuais e integrações · Performance, SEO técnico e CMS |
 | 04 | **Marketing Digital** | Tráfego pago e orgânico guiados por dado. Criativos testados, públicos segmentados e leitura clara de resultado. | Meta Ads, Google Ads e TikTok · SEO e marketing de conteúdo · Funil, CRM e automação · Relatórios de performance |
 | 05 | **Social Media** | Calendário editorial, narrativa e design de feed que sustentam a marca ao longo do tempo — sem repetição vazia. | Planejamento e calendário · Arte, legenda e hashtag · Reels, carrosséis e stories · Gestão e resposta de comunidade |
-| 06 | **Motion & Conteúdo** | Movimento com propósito: animações de marca, vídeos curtos e assets prontos para anúncio e redes. | Logo reveal e motion branding · Vídeos para tráfego pago · Edição e legendas dinâmicas · Banco de assets da marca |
 
 *Cada card: número `/ 0X`, ícone de linha em SVG, spotlight que segue o cursor, tilt 3D sutil.*
 
@@ -94,29 +94,26 @@ skyline-site/
 
 **Case 1 — Aurora Café** · chips: Branding · Identidade · Site
 > Reposicionamento completo de uma cafeteria de bairro para marca de origem: naming de linha, identidade, embalagem e site com pedido integrado.
-Métricas: Reconhecimento **+184%** · Pedidos online **3,2×** · link: `Quero algo assim`
+Link: `Quero algo assim`
 Arte: SVG inline (grid técnico, círculo degradê, cartão de tipografia “AURORA”, estrela azul)
 
 **Case 2 — Nova Finanças** · chips: Web design · Desenvolvimento · SEO
 > Site institucional e plataforma de conteúdo para uma consultoria financeira: design system próprio, blog escalável e migração sem perda de autoridade.
-Métricas: Tráfego orgânico **+212%** · Conversão **4,8%** · link: `Ver como fazemos`
+Link: `Ver como fazemos`
 Arte: SVG inline (2 janelas de UI antes/depois do design + linha de gráfico ascendente)
 
 **Case 3 — Maré Alta Surf House** · chips: Social media · Tráfego pago · Conteúdo
 > Reposicionamento de conteúdo e campanhas de verão para uma surf house no litoral: identidade de feed, criativos de anúncio e calendário de 90 dias.
-Métricas: Alcance **+430%** · ROAS **6,4×** · link: `Planejar minha campanha`
+Link: `Planejar minha campanha`
 Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 
 **7.1 · Antes & Depois (`.ba`)** — comparador arrastável (mouse, toque e teclado)
 - eyebrow `04.1 — Antes & depois` · H2 `O mesmo negócio. Outra percepção.` · sub: `Arraste para comparar a presença digital antes da Skyline e depois do redesign de marca e site.`
-- **Lado ESQUERDA (antes):** SVG de site genérico feio — “Padaria Pão & Cia”, serifada, blocos cinza, anotações: *Sem hierarquia visual · Textos genéricos · Fotos desalinhadas · Paleta inconsistente · Sem chamada de ação*
-- **Lado DIREITA (depois):** SVG do redesign — wordmark, título `Pão quente, marca viva.`, CTAs `Encomendar agora` / `Ver menu`, card de cardápio digital, rodapé de métricas: *+312% ENCOMENDAS · 4.9 ★ AVALIAÇÃO · 1.2s CARREGAMENTO*
+- **Lado ESQUERDA (antes):** `img/antes.jpg`, exemplo de site genérico feio — “Padaria Pão & Cia”, serifada, blocos cinza, anotações: *Sem hierarquia visual · Textos genéricos · Fotos desalinhadas · Paleta inconsistente · Sem chamada de ação*
+- **Lado DIREITA (depois):** `img/depois.jpg`, exemplo do redesign — wordmark, título `Pão quente, marca viva.`, CTAs `Encomendar agora` / `Ver menu`, card de cardápio digital
 - Tags `Antes` / `Depois` + alça central + dica `Arraste ←→`
 
-### 8 · Números (`section#numeros`) — contadores animados
-`120+` Projetos entregues · `48` Marcas construídas · `97%` Clientes que retornam · `5 anos` De estúdio
-
-### 9 · Depoimentos (`section#depoimentos`) — 3 quotes (texto em Fraunces Italic)
+### 8 · Depoimentos (`section#depoimentos`) — 3 quotes (texto em Fraunces Italic)
 **Cabeçalho:** eyebrow `05 — Clientes` · H2 `Quem já ganhou forma.` · sub: `Depoimentos de quem contratou branding, site e mídia com a gente — e voltou para o próximo projeto.`
 
 1. > A Skyline entregou muito além de um logotipo. Recebemos um sistema de marca completo, com manual, templates e um site que finalmente parece com o que a gente sempre quis ser.
@@ -126,7 +123,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 3. > Nosso feed virou vitrine. Os criativos de anúncio são os melhores que já tivemos: pararam de parecer propaganda e começaram a parecer conteúdo que as pessoas salvam.
    — **João Duarte**, Diretor · Maré Alta Surf House (JD, 5 estrelas)
 
-### 10 · FAQ (`section#faq`) — acordeão `<details>` (7 perguntas)
+### 9 · FAQ (`section#faq`) — acordeão `<details>` (7 perguntas)
 **Cabeçalho:** eyebrow `06 — Dúvidas` · H2 `Perguntas frequentes.` · apoio: `Não encontrou o que procurava? Fale direto com a gente — respondemos em até 1 dia útil.` · botão `Falar com o estúdio`
 
 1. **Quanto custa um projeto com a Skyline?** — Trabalhamos com escopo fechado por projeto e também com mensalidades de acompanhamento. Uma identidade visual parte de R$ 3.500, um site institucional de R$ 2.800 e planos de marketing digital a partir de R$ 1.500/mês. Após o briefing enviamos uma proposta detalhada, com fases, prazos e valores discriminados.
@@ -137,24 +134,24 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 6. **Como funciona o pagamento?** — Projetos: 50% no início e 50% na entrega final, ou em parcelas alinhadas às fases. Mensalidades: cobrança no dia acordado, sem fidelidade obrigatória — pedimos apenas 30 dias de aviso para encerramento.
 7. **Vocês dão suporte depois do lançamento?** — Sim. Todo site sai com 30 dias de suporte inclusos para ajustes e dúvidas. Depois disso, oferecemos planos de manutenção, evolução contínua e gestão de campanhas com relatório mensal.
 
-### 11 · Contato (`section#contato`) — infos + formulário
+### 10 · Contato (`section#contato`) — infos + formulário
 - eyebrow `07 — Contato` · H2 `Vamos dar forma à sua ideia?`
 - apoio: `Conte o que você precisa. Em até 1 dia útil retornamos com próximos passos, prazo estimado e faixa de investimento.`
 - **Infos:** E-mail `ola@skyline.studio` · WhatsApp `+55 41 99999-9999` · Estúdio `Guaratuba · Paraná · Brasil` · Atendimento `Seg–Sex · 9h às 18h`
-- **Formulário (campos):** Nome* · Empresa · E-mail* · WhatsApp (com máscara) · Serviço de interesse* (select: Branding & Identidade / Design Gráfico / Site ou E-commerce / Marketing Digital / Tráfego pago / Social Media / Motion & Conteúdo / Pacote completo) · Faixa de investimento (select: Até R$ 3.000 / R$ 3.000–8.000 / R$ 8.000–20.000 / Acima de R$ 20.000 / Mensalidade recorrente) · Sobre o projeto* (textarea)
+- **Formulário (campos):** Nome* · Empresa · E-mail* · WhatsApp (com máscara) · Serviço de interesse* (select: Branding & Identidade / Design Gráfico / Site ou E-commerce / Marketing Digital / Tráfego pago / Social Media / Pacote completo) · Faixa de investimento (select: Até R$ 3.000 / R$ 3.000–8.000 / R$ 8.000–20.000 / Acima de R$ 20.000 / Mensalidade recorrente) · Sobre o projeto* (textarea)
 - **Botão:** `Enviar pelo WhatsApp` — valida os campos, monta a mensagem e abre `wa.me`
 - **Nota:** `Seus dados são usados apenas para responder ao contato. Sem spam, sem repasse.`
 
-### 12 · CTA final (`section.finale`)
+### 11 · CTA final (`section.finale`)
 - símbolo `#sky` animado · eyebrow: `Skyline — Ideias que ganham forma`
 - **H2:** `SUA MARCA ACIMA DO HORIZONTE` (“HORIZONTE” em degradê)
 - apoio: `Identidade, design, site e mídia trabalhando na mesma direção — porque o céu é o limite.`
 - botões: `Solicitar proposta` · `Ver portfólio`
 
-### 13 · Footer (`footer.footer`)
+### 12 · Footer (`footer.footer`)
 - **Marca:** logo oficial + texto: `Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Ideias que ganham forma.`
-- **Social:** Instagram · LinkedIn · Behance · Dribbble (ícones SVG, `href="#"` para trocar)
-- **Coluna Serviços:** Branding · Design gráfico · Sites & e-commerce · Marketing digital · Social media · Motion
+- **Social:** só Instagram (ícone SVG, `href="#"` para trocar)
+- **Coluna Serviços:** Branding · Design gráfico · Sites & e-commerce · Marketing digital · Social media
 - **Coluna Estúdio:** Sobre · Processo · Trabalhos · Clientes · FAQ
 - **Coluna Contato:** ola@skyline.studio · +55 41 99999-9999 · Solicitar proposta · Guaratuba · PR
 - **Wordmark gigante:** `SKYLIN` + barras em fade vertical + `lightline` acima
@@ -173,13 +170,13 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 | **Símbolo oficial** (estrela sobre o horizonte) | SVG vetorial `#sky` / `#skyMono` | navbar, hero, finale, favicon | sprite inline no topo do HTML (`<defs>` do guia v2) |
 | **E em barras** | SVG vetorial `#bars` | wordmark (nav, hero, footer) | idem |
 | **Estrela 4 pontas** | SVG `#pStar` / `#i-star` | marquee, bullets, ícones, footer | idem |
-| **estrela-cromada.png** (render chrome 3D) | PNG 277×479 | hero, flutuando sob as provas | base64 no arquivo único · `img/estrela-cromada.png` na versão separada |
+| **estrela-cromada.png** (render chrome 3D) | PNG 277×479 | não usada no momento | `img/estrela-cromada.png` |
 | **fita-cromada.png** (metal líquido) | PNG 260×599 | seção Estúdio, lateral direita | base64 · `img/fita-cromada.png` |
 | **Arte case Aurora** | SVG inline | card 1 de Trabalhos | `<svg viewBox="0 0 640 440">` dentro de `.work__art` |
 | **Arte case Nova** | SVG inline | card 2 de Trabalhos | idem |
 | **Arte case Maré Alta** | SVG inline | card 3 de Trabalhos | idem |
-| **Antes (site feio)** | SVG inline 800×450 | comparador, camada esquerda | `.ba__before` |
-| **Depois (redesign)** | SVG inline 800×450 | comparador, camada direita | `.ba__after` |
+| **Antes** | JPG 1600×900 | comparador, camada esquerda | `img/antes.jpg` (base64 no arquivo único) |
+| **Depois** | JPG 1600×900 | comparador, camada direita | `img/depois.jpg` (base64 no arquivo único) |
 | **Favicon** | data-URI SVG | aba do navegador | `<link rel="icon">` |
 | **Ícones de UI** (seta, check, mail, phone, pin, sliders, redes…) | SVG sprite `#i-*` | botões, infos, social | sprite inline |
 
@@ -195,13 +192,13 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 3. Tipografia (`.eyebrow`, `.grad`, `.outline`, `.mono`)
 4. Botões (`.btn`, preenchimento que sobe, `.magnetic`)
 5. Navbar + menu mobile + progresso
-6. Hero (v2: `.wm`, `.tagline`, `.hero__sym` + `arcIn/starIn/breathe`, `.stars`, `.sunrise`, `.hero__trust`, `.chrome-star`)
-7. Marquee · Manifesto · Serviços (spotlight/tilt) · Processo · Trabalhos · `.ba` (comparador) · Stats · Quotes · FAQ · Contato/form · Finale · Footer
+6. Hero (v2: `.wm`, `.tagline`, `.hero__sym` + `arcIn/starIn/breathe`, `.stars`, `.sunrise`, `.hero__trust`)
+7. Marquee · Manifesto · Serviços (spotlight/tilt) · Processo · Trabalhos · `.ba` (comparador) · Quotes · FAQ · Contato/form · Finale · Footer
 8. **Marca v2** (wordmark, tagline, luz, chrome, Fraunces italic, gradiente com lumen)
 9. Cursor/toast/topo · Reveal (`.rv`) · Responsivo (1080/900/640) · `prefers-reduced-motion`
 
 ### JS (`codigo/js/script.js`, módulos na ordem)
-1. Ano dinâmico · 2. Navbar stuck + barra de progresso + voltar ao topo · 3. Menu mobile · 4. Reveal on scroll (IntersectionObserver) · 5. Contadores animados · 6. Duplicação do marquee · 7. Spotlight nos cards · 8. Tilt 3D · 9. Botões magnéticos · 10. Cursor personalizado · 11. Comparador antes/depois (pointer + teclado, ARIA slider) · 12. Máscara de telefone · 13. Toast · 14. Formulário → valida → monta mensagem → abre WhatsApp (`var PHONE`) · 15. Scroll suave com offset · 16. Destaque da seção ativa na nav
+1. Ano dinâmico · 2. Navbar stuck + barra de progresso + voltar ao topo · 3. Menu mobile · 4. Reveal on scroll (IntersectionObserver) · 5. Duplicação do marquee · 6. Spotlight nos cards · 7. Tilt 3D · 8. Botões magnéticos · 9. Cursor personalizado · 10. Comparador antes/depois (pointer + teclado, ARIA slider) · 11. Máscara de telefone · 12. Toast · 13. Formulário → valida → monta mensagem → abre WhatsApp (`var PHONE`) · 14. Scroll suave com offset · 15. Destaque da seção ativa na nav
 
 ---
 
@@ -212,8 +209,9 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 | Número do WhatsApp | `js/script.js` (ou fim do `index.html`) | `var PHONE = "5541999999999"` |
 | E-mail / telefone visíveis | HTML seção `#contato` + footer | `ola@skyline.studio` |
 | Textos de hero/seções | HTML (ou `codigo/index.html`) | o próprio texto — está tudo em português claro |
-| Cases e métricas | HTML seção `#trabalhos` | `<article class="work` |
+| Cases | HTML seção `#trabalhos` | `<article class="work` |
 | Preços do FAQ | HTML seção `#faq` | primeira `<details>` |
 | Cores da marca | CSS `:root` | `--blue`, `--violet`, `--lumen` |
-| Renders chrome | `img/` (versão separada) ou base64 (único) | `estrela-cromada.png` |
+| Renders chrome | `img/` (versão separada) ou base64 (único) | `fita-cromada.png` |
+| Antes e depois | `img/` | `antes.jpg`, `depois.jpg` |
 | Logo | sprite `<defs>` no topo do HTML | `id="sky"`, `id="bars"` |

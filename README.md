@@ -32,7 +32,9 @@ python3 -m http.server 8080
 ├── css/styles.css    ← todo o estilo (tokens da marca no :root)
 ├── js/script.js      ← todas as interações (reveal, comparador, form → WhatsApp…)
 ├── img/
-│   ├── estrela-cromada.png   ← render chrome 3D (hero)
+│   ├── antes.jpg             ← comparador antes/depois (lado esquerdo)
+│   ├── depois.jpg            ← comparador antes/depois (lado direito)
+│   ├── estrela-cromada.png   ← render chrome 3D (não usado no momento)
 │   └── fita-cromada.png      ← metal líquido (seção Estúdio)
 ├── standalone.html   ← VERSÃO ARQUIVO ÚNICO: tudo embutido (CSS, JS, imagens em base64)
 ├── ESTRUTURA.md      ← mapa completo: seções, textos, imagens e arquitetura do código
@@ -54,16 +56,17 @@ python3 -m http.server 8080
 |---|---|
 | Número do WhatsApp do formulário | `js/script.js` → `var PHONE = "5541999999999"` |
 | E-mail e telefone visíveis | `index.html` → seção `#contato` e footer |
-| Redes sociais | `index.html` → bloco `.socials` (troque os `href="#"`) |
-| Cases, métricas e depoimentos | `index.html` → seções `#trabalhos` e `#depoimentos` |
+| Instagram | `index.html` → bloco `.socials` (troque o `href="#"` pelo link do perfil) |
+| Cases e depoimentos | `index.html` → seções `#trabalhos` e `#depoimentos` |
+| Imagens do antes e depois | troque `img/antes.jpg` e `img/depois.jpg` (mesmo nome, 1600×900). O `standalone.html` leva uma cópia embutida e não muda sozinho |
 | Preços do FAQ | `index.html` → primeira `<details>` de `#faq` |
 | Cores / easing / fontes | `css/styles.css` → bloco `:root` |
 | Logo (estrela + arco + barras) | `index.html` → sprite `<defs>` no topo (`#sky`, `#bars`) |
 
 ## 🧩 Seções da página
 
-Navbar · Hero (nome da marca + tagline) · Marquee · Estúdio/Manifesto · 6 Serviços ·
-Processo em 4 etapas · 3 Cases + comparador **antes/depois** arrastável · Números animados ·
+Navbar · Hero (nome da marca + tagline) · Marquee · Estúdio/Manifesto · 5 Serviços ·
+Processo em 4 etapas · 3 Cases + comparador **antes/depois** arrastável ·
 Depoimentos · FAQ · Contato (formulário → WhatsApp) · CTA final · Footer com wordmark gigante.
 
 ## ♿ Performance & acessibilidade
