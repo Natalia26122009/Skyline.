@@ -173,7 +173,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 | **fita-cromada.png** (metal líquido) | PNG 260×599 | seção Estúdio, lateral direita | base64 · `img/fita-cromada.png` |
 | **Arte case Aurora** | `img/aurora-cafe.jpg` | card 1 de Trabalhos | foto da prancha de identidade dentro de `.work__art.work__art--photo` |
 | **Arte case Nova** | `img/nova-financas.jpg` | card 2 de Trabalhos | imagem da apresentação da marca dentro de `.work__art.work__art--photo` |
-| **Arte case Maré Alta** | SVG inline | card 3 de Trabalhos | idem |
+| **Arte case Maré Alta** | `img/mare-alta.jpg` | card 3 de Trabalhos | foto 16:9 dentro de `.work__art.work__art--photo.work__art--wide` |
 | **Antes** | JPG 1600×900 | comparador, camada esquerda | `img/antes.jpg` (base64 no arquivo único) |
 | **Depois** | JPG 1600×900 | comparador, camada direita | `img/depois.jpg` (base64 no arquivo único) |
 | **Favicon** | data-URI SVG | aba do navegador | `<link rel="icon">` |
