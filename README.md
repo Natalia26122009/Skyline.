@@ -34,6 +34,7 @@ python3 -m http.server 8080
 ├── img/
 │   ├── hero-ceu.jpg          ← fundo do hero (céu estrelado e prédios)
 │   ├── aurora-cafe.jpg       ← prancha de identidade do case Aurora Café (Trabalhos)
+│   ├── nova-financas.jpg     ← apresentação da marca do case Nova Finanças (Trabalhos)
 │   ├── antes.jpg             ← comparador antes/depois (lado esquerdo)
 │   ├── depois.jpg            ← comparador antes/depois (lado direito)
 │   ├── estrela-cromada.png   ← render chrome 3D (não usado no momento)
