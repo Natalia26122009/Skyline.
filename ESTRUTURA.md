@@ -171,7 +171,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 | **Estrela 4 pontas** | SVG `#pStar` / `#i-star` | marquee, bullets, ícones, footer | idem |
 | **estrela-cromada.png** (render chrome 3D) | PNG 277×479 | não usada no momento | `img/estrela-cromada.png` |
 | **fita-cromada.png** (metal líquido) | PNG 260×599 | seção Estúdio, lateral direita | base64 · `img/fita-cromada.png` |
-| **Arte case Aurora** | SVG inline | card 1 de Trabalhos | `<svg viewBox="0 0 640 440">` dentro de `.work__art` |
+| **Arte case Aurora** | `img/aurora-cafe.jpg` | card 1 de Trabalhos | foto da prancha de identidade dentro de `.work__art.work__art--photo` |
 | **Arte case Nova** | SVG inline | card 2 de Trabalhos | idem |
 | **Arte case Maré Alta** | SVG inline | card 3 de Trabalhos | idem |
 | **Antes** | JPG 1600×900 | comparador, camada esquerda | `img/antes.jpg` (base64 no arquivo único) |
