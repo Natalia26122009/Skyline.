@@ -135,7 +135,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 7. **Vocês dão suporte depois do lançamento?** — Sim. Todo site sai com 30 dias de suporte inclusos para ajustes e dúvidas. Depois disso, oferecemos planos de manutenção, evolução contínua e gestão de campanhas com relatório mensal.
 
 ### 10 · Contato (`section#contato`) — infos + formulário
-- eyebrow `07 — Contato` · H2 `Vamos dar forma à sua ideia?`
+- eyebrow `07 — Contato` · H2 `Vamos dar forma a sua ideia?`
 - apoio: `Conte o que você precisa. Em até 1 dia útil retornamos com próximos passos, prazo estimado e faixa de investimento.`
 - **Infos:** E-mail `ola@skyline.studio` · WhatsApp `+55 41 99999-9999` · Estúdio `Guaratuba · Paraná · Brasil` · Atendimento `Seg–Sex · 9h às 18h`
 - **Formulário (campos):** Nome* · Empresa · E-mail* · WhatsApp (com máscara) · Serviço de interesse* (select: Branding & Identidade / Design Gráfico / Site ou E-commerce / Marketing Digital / Tráfego pago / Social Media / Pacote completo) · Faixa de investimento (select: Até R$ 3.000 / R$ 3.000–8.000 / R$ 8.000–20.000 / Acima de R$ 20.000 / Mensalidade recorrente) · Sobre o projeto* (textarea)
