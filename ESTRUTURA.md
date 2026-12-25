@@ -43,12 +43,12 @@ skyline-site/
 - **Extra:** barra de progresso de leitura (`.progress`) no rodapé da nav
 
 ### 2 · Hero (`section.hero`) — ABERTURA COM O NOME DA EMPRESA
-- **Fundo:** céu estrelado (8 pontos cintilantes) + luz de horizonte `.sunrise` no pé
-- **Pills:** `Aceitando projetos · 2026` · `Estúdio criativo · Guaratuba / PR — remoto para todo o Brasil`
+- **Fundo:** foto `img/hero-ceu.jpg` (céu estrelado, Via Láctea e prédios) com véu navy em degradê para leitura
+- **Kicker:** `Estúdio criativo` (acima do H1, mesmo estilo da tagline)
 - **Símbolo animado:** arco se desenha (1.4s) → estrela nasce (1.2s, delay .5s) → halo respira (4.4s loop)
 - **H1 (nome):** `SKYLIN` + E em barras *(aria-label="Skyline")*
 - **Tagline:** `O céu é o limite.` — “limite.” em degradê lumen→violeta
-- **Lead:** `Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Estratégia, criatividade e tecnologia para marcas que querem ultrapassar a linha do horizonte.`
+- **Lead:** `Marketing digital, design, branding e desenvolvimento de sites.`
 - **Botões:** `Começar um projeto` (sólido) · `Ver trabalhos` (contorno)
 - **Provas (3):** `Entregas semanais` · `Escopo e preço transparentes` · `Suporte pós-lançamento`
 

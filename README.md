@@ -32,6 +32,7 @@ python3 -m http.server 8080
 ├── css/styles.css    ← todo o estilo (tokens da marca no :root)
 ├── js/script.js      ← todas as interações (reveal, comparador, form → WhatsApp…)
 ├── img/
+│   ├── hero-ceu.jpg          ← fundo do hero (céu estrelado e prédios)
 │   ├── antes.jpg             ← comparador antes/depois (lado esquerdo)
 │   ├── depois.jpg            ← comparador antes/depois (lado direito)
 │   ├── estrela-cromada.png   ← render chrome 3D (não usado no momento)
@@ -58,6 +59,7 @@ python3 -m http.server 8080
 | E-mail e telefone visíveis | `index.html` → seção `#contato` e footer |
 | Instagram | `index.html` → bloco `.socials` (troque o `href="#"` pelo link do perfil) |
 | Cases e depoimentos | `index.html` → seções `#trabalhos` e `#depoimentos` |
+| Fundo do hero (céu e prédios) | troque `img/hero-ceu.jpg` (mesmo nome, deitada 1600×900). O `standalone.html` leva uma cópia embutida e não muda sozinho |
 | Imagens do antes e depois | troque `img/antes.jpg` e `img/depois.jpg` (mesmo nome, 1600×900). O `standalone.html` leva uma cópia embutida e não muda sozinho |
 | Preços do FAQ | `index.html` → primeira `<details>` de `#faq` |
 | Cores / easing / fontes | `css/styles.css` → bloco `:root` |
