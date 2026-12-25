@@ -109,8 +109,8 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 
 **7.1 · Antes & Depois (`.ba`)** — comparador arrastável (mouse, toque e teclado)
 - eyebrow `04.1 — Antes & depois` · H2 `O mesmo negócio. Outra percepção.` · sub: `Arraste para comparar a presença digital antes da Skyline e depois do redesign de marca e site.`
-- **Lado ESQUERDA (antes):** `img/antes.jpg`, exemplo de site genérico feio — “Padaria Pão & Cia”, serifada, blocos cinza, anotações: *Sem hierarquia visual · Textos genéricos · Fotos desalinhadas · Paleta inconsistente · Sem chamada de ação*
-- **Lado DIREITA (depois):** `img/depois.jpg`, exemplo do redesign — wordmark, título `Pão quente, marca viva.`, CTAs `Encomendar agora` / `Ver menu`, card de cardápio digital
+- **Lado ESQUERDA (antes):** `img/antes.jpg`, screenshot do site amador da “Padaria Pão & Cia” — header marrom com links sublinhados, fotos desalinhadas, contato com e-mail de exemplo
+- **Lado DIREITA (depois):** `img/depois.jpg`, homepage nova da Pão & Cia (escura, croissants em destaque, cards de café da manhã/pães, funcionamento e localização); imagem 3:2 ajustada para 1600×900 com fundo desfocado, sem cortes
 - Tags `Antes` / `Depois` + alça central + dica `Arraste ←→`
 
 ### 8 · Depoimentos (`section#depoimentos`) — 3 quotes (texto em Fraunces Italic)
