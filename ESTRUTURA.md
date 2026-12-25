@@ -143,7 +143,6 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 - **Nota:** `Seus dados são usados apenas para responder ao contato. Sem spam, sem repasse.`
 
 ### 11 · CTA final (`section.finale`)
-- símbolo `#sky` animado · eyebrow: `Skyline — Ideias que ganham forma`
 - **H2:** `SUA MARCA ACIMA DO HORIZONTE` (“HORIZONTE” em degradê)
 - apoio: `Identidade, design, site e mídia trabalhando na mesma direção — porque o céu é o limite.`
 - botões: `Solicitar proposta` · `Ver portfólio`
@@ -167,7 +166,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 
 | Imagem | Tipo | Onde entra | Como está no código |
 |---|---|---|---|
-| **Símbolo oficial** (estrela sobre o horizonte) | SVG vetorial `#sky` / `#skyMono` | navbar, hero, finale, favicon | sprite inline no topo do HTML (`<defs>` do guia v2) |
+| **Símbolo oficial** (estrela sobre o horizonte) | SVG vetorial `#sky` / `#skyMono` | navbar, hero, rodapé, favicon | sprite inline no topo do HTML (`<defs>` do guia v2) |
 | **E em barras** | SVG vetorial `#bars` | wordmark (nav, hero, footer) | idem |
 | **Estrela 4 pontas** | SVG `#pStar` / `#i-star` | marquee, bullets, ícones, footer | idem |
 | **estrela-cromada.png** (render chrome 3D) | PNG 277×479 | não usada no momento | `img/estrela-cromada.png` |

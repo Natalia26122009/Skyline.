@@ -88,9 +88,6 @@ h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;letter-spacing:-.035
   color:var(--violet);display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;
 }
 .eyebrow::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,var(--blue),var(--violet))}
-.eyebrow--star::before{display:none}
-.eyebrow--star{display:block;text-align:center}
-.eyebrow--star svg{display:inline-block;vertical-align:-2px;margin-right:8px}
 .sec-head{display:flex;flex-wrap:wrap;gap:20px clamp(24px,5vw,72px);align-items:flex-end;justify-content:space-between;margin-bottom:clamp(44px,6vw,84px)}
 .sec-head h2{font-size:clamp(38px,6.4vw,86px);max-width:16ch}
 .sec-head p{max-width:44ch;color:var(--ink-2);margin:0;font-size:clamp(15px,1.15vw,17.5px)}
@@ -345,7 +342,7 @@ details[open] summary{color:var(--blue-soft)}
 
 /* ---------- CTA final / Footer ---------- */
 .finale{text-align:center;padding-block:clamp(90px,12vw,180px);position:relative;overflow:hidden}
-.finale h2{font-size:clamp(44px,10.5vw,150px);line-height:.9;letter-spacing:-.05em}
+.finale h2{font-size:clamp(36px,8.6vw,120px);line-height:.9;letter-spacing:-.05em}
 .finale p{max-width:52ch;margin:26px auto 38px;color:var(--ink-2);font-size:clamp(15px,1.3vw,18px)}
 .finale__actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .finale__glow{position:absolute;left:50%;top:50%;width:min(900px,110vw);aspect-ratio:2.2/1;transform:translate(-50%,-50%);
@@ -492,8 +489,7 @@ details[open] summary{color:var(--blue-soft)}
 .grad{background:linear-gradient(96deg,var(--white) 2%,var(--lumen) 26%,var(--blue) 50%,var(--violet) 76%,var(--white) 98%);
   background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 9s linear infinite}
 
-/* finale + footer com a marca */
-.finale__sky{width:clamp(92px,12vw,140px);height:auto;margin:0 auto 28px;overflow:visible}
+/* footer com a marca */
 .footer__mark.wm{display:flex;justify-content:center;letter-spacing:.08em;font-weight:700;gap:.12em;
   font-size:clamp(44px,15vw,212px);line-height:.82}
 

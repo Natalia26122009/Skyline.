@@ -61,7 +61,7 @@ python3 -m http.server 8080
 | Imagens do antes e depois | troque `img/antes.jpg` e `img/depois.jpg` (mesmo nome, 1600×900). O `standalone.html` leva uma cópia embutida e não muda sozinho |
 | Preços do FAQ | `index.html` → primeira `<details>` de `#faq` |
 | Cores / easing / fontes | `css/styles.css` → bloco `:root` |
-| Depois de mudar o CSS ou o JS | aumente o número em `?v=3` no `index.html`, para quem já visitou o site receber a versão nova |
+| Depois de mudar o CSS ou o JS | aumente o número em `?v=N` no `index.html`, para quem já visitou o site receber a versão nova |
 | Logo (estrela + arco + barras) | `index.html` → sprite `<defs>` no topo (`#sky`, `#bars`) |
 
 ## 🧩 Seções da página
