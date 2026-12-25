@@ -148,7 +148,7 @@ Arte: SVG inline (3 telas de celular em perspectiva com feed degradê)
 - botões: `Solicitar proposta` · `Ver portfólio`
 
 ### 12 · Footer (`footer.footer`)
-- **Marca:** logo oficial + texto: `Estúdio criativo de marketing digital, design gráfico, branding e desenvolvimento de sites. Ideias que ganham forma.`
+- **Marca (centralizada, largura toda):** símbolo `#sky` + wordmark grande + tagline `O céu é o limite.` + texto: `Marketing, design, branding e sites para marcas que não aceitam ficar abaixo da linha.`
 - **Social:** só Instagram (ícone SVG, `href="#"` para trocar)
 - **Coluna Serviços:** Branding · Design gráfico · Sites & e-commerce · Marketing digital · Social media
 - **Coluna Estúdio:** Sobre · Processo · Trabalhos · Clientes · FAQ
